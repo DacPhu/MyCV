@@ -1,0 +1,203 @@
+    %-------------------------
+% Resume in Latex
+% Author : Sourabh Bajaj
+% Website: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[pdftex]{hyperref}
+\usepackage{fancyhdr}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item\small{
+    \textbf{#1:}{ #2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{\href{http://sourabhbajaj.com/}{\Large Dac-Phu Phan Le}} & Email : \href{phanledacphu2204@outlook.com}{phanledacphu2204@outlook.com}\\
+  \href{https://github.com/DacPhu}{GitHub} & Mobile : +84 982467112 \\
+\end{tabular*}
+
+
+%-----------Summary-----------------
+\section{SUMMARY}
+Engineer focused on developing reliable and scalable software systems aligned with modern architectural practices. Experienced in end-to-end system design, performance optimization, and leveraging advanced technologies, including AI, to enhance functionality and efficiency.
+
+
+%-----------EDUCATION-----------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Science - VNUHCM}{Ho Chi Minh, Viet Nam}
+      {Master in Computer Science}{Dec. 2025 -- Present}
+    \resumeSubheading
+      {University of Science - VNUHCM}{Ho Chi Minh, Viet Nam}
+      {Honor Bachelor in Information of Technology \hspace{5pt}  GPA: 3.86/4 - Classification: Excellent}{Aug. 2021 -- Oct. 2025}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+        {Zalo}{Viet Nam}
+        {Senior Software Engineer}{April 2025 - Present}
+        \resumeItemListStart
+        \resumeItem{ZStorage}
+        {A scalable distributed storage platform built with \textbf{Java (Spring Boot)}. Implemented a high-performance storage engine supporting \textbf{block-level} data management with replication, partitioning, load balancing, and automated health monitoring to ensure reliability and fault tolerance. Designed a schema-driven sharding mechanism for \textbf{metadata}, enabling flexible data distribution and seamless evolution of sharding strategies as system requirements scale. Built storage services that expose \textbf{S3-compatible} APIs, supporting complete \textbf{upload, download, delete} workflows and object operations.
+
+        The system integrates both \textbf{RESTful APIs (HTTP/2, HTTP/1.1)} and \textbf{Apache Thrift–based RPC} to enable efficient client and inter-service communication. Architected with a multi-tenant model to provide strong isolation, scalability, and resource control across different users within a shared infrastructure. Additionally, implemented data migration pipelines capable of transferring hundreds of terabytes while maintaining consistency and system stability.}
+        \resumeItemListEnd
+    
+    \resumeSubheading
+      {OPSWAT}{Viet Nam}
+      {Associate Software Engineer}{May 2024 - March 2025}
+      \resumeItemListStart
+        \resumeItem{CVE Search}
+          {Designing and implementing \textbf{PostgreSQL} Database of Common Vulnerabilites and Exposures and algorithm for searching. Beside it, building and maintaining a data pipeline with \textbf{Airflow Apache}, \textbf{Python} for the database.}
+        \resumeItem{Network Sensor}
+          {The \textbf{Python} core in an IDS (Instruction Detection System) which used for catching network-traffic for parsing data, response for traffic network with \textbf{RabbitMQ}, \textbf{Redis} and use \textbf{SQLite} database.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Teaching}{Viet Nam}
+      {Algorithm Teacher (C++)}{April 2023 - December 2024}
+
+    % \resumeSubheading
+    %   {Lucena Research}{Atlanta, GA}
+    %   {Data Scientist}{Summer 2012 and 2013}
+    %   \resumeItemListStart
+    %     \resumeItem{Portfolio Management}
+    %       {Created models for portfolio hedging,  portfolio optimization and price forecasting. Also creating a strategy backtesting engine used for simulating and backtesting strategies.}
+    %     \resumeItem{QuantDesk}
+    %       {Python backend for a web application used by hedge fund managers for portfolio management.}
+    %   \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------SCIENCE PAPER-----------------
+
+\section{Science Paper}
+  \resumeSubHeadingListStart
+    \resumeSubItem{ICMV 2025 (CORE RANKING: C)} 
+        {Foundation-Guided Active Learning for Efficient Ultrasound Image Segmentation}
+    \resumeSubItem{ISBI 2025 (ERA2010: A)}
+        {Human-in-the-Loop Semi-Supervised Uterine Cervix Ultrasound Image Segmentation}
+    \resumeSubItem{SOICT 2025}
+        {PerceptionBrowser: Enhancing information retrieval system with spatial-temporal knowledge.}
+    \resumeSubItem{SOICT 2024}
+        {CLIP-Enhanced Lifelog retrieval system: Robust multimodal media search with real-time performance.}
+  \resumeSubHeadingListEnd
+%-----------PROJECTS-----------------
+\section{Projects}
+  \resumeSubHeadingListStart
+    % \resumeSubItem{Text steganography Application}
+    %   {An application with \textbf{NodeJs(Typescript)}, \textbf{Python} for encryption and decryption of a message in a text generated by AI models.}
+    \resumeSubItem{Lifelog retrieval system}
+      {Robust multimodal media search with real-time performance with \textbf{Python}.}
+    % \resumeSubItem{Chess Vision}
+    %   {An application writed by \textbf{Java} integrates the \textbf{openCV(C/C++)} library and the \textbf{YOLOv8} model to identify chessborads, offering various features and games designed to enhance players chess skills and strategic thinking.}
+    % \resumeSubItem{Education Ecosystems}
+    %   {An education ecosystem of fullstack applications can adapt large scale user}
+    %     \resumeItemListStart
+    %       \resumeItem{Ielts Mock-test application}{Python, Postgresql}
+    %       \resumeItem{Competitive programming application} {RabbitMQ, Redis, Docker, Apache Airflow, PostgreSQL, mongoDB, SQlite, Kafka}
+    %    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+%
+%--------PROGRAMMING SKILLS------------
+\section{Programming Skills}
+ \resumeSubHeadingListStart
+   \resumeItemListStart
+      \resumeItem{Languages}{Java, Python, C++, SQL}
+      \resumeItem{Technologies} {Redis, Docker, PostgreSQL, Kafka, ScyllaDB}
+   \resumeItemListEnd
+ \resumeSubHeadingListEnd
+
+%-----------Achievements-----------------
+\section{Achievements}
+  \resumeSubHeadingListStart
+    \resumeSubItem{ICPC}{International Collegiate Programming Contest}
+      \resumeItemListStart
+      \resumeItem{Viet Nam National ICPC}{ Second Prize (2023), Third Prize  (2022, 2021), Honorable Prize (2024)}
+      \resumeItemListEnd
+    \resumeSubItem{AI Challenge (Ho Chi Minh City Artificial Intelligence Challenge)}{Honorable Prize (2024)}
+    \resumeItem{University of Science - VNUHCM}{Top 5 GPA of honors programs (2021)}
+
+    
+  \resumeSubHeadingListEnd
+
+%-----------Certificates-----------------
+% \section{Certificates}
+%   \resumeSubHeadingListStart
+%     \resumeSubItem{AWS}{Amazon Web Services}
+%       \resumeItemListStart
+%       \resumeItem{Associate Solution Architecture}{}
+%       \resumeItemListEnd
+%     \resumeItemListEnd
+    
+%   \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
+
